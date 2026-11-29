@@ -1,0 +1,314 @@
+[
+  {
+    "id": "barbell-back-squat",
+    "name": "Barbell back squat",
+    "muscle": "Legs",
+    "equipment": "Barbell",
+    "level": "Intermediate",
+    "cues": [
+      "Bar rests on your upper back, not your neck",
+      "Sit down between your heels, knees follow your toes",
+      "Drive up through the whole foot"
+    ]
+  },
+  {
+    "id": "bench-press",
+    "name": "Bench press",
+    "muscle": "Chest",
+    "equipment": "Barbell",
+    "level": "Intermediate",
+    "cues": [
+      "Shoulder blades squeezed together and down",
+      "Lower the bar to mid-chest under control",
+      "Feet flat, press the bar back over your shoulders"
+    ]
+  },
+  {
+    "id": "bent-over-row",
+    "name": "Bent-over row",
+    "muscle": "Back",
+    "equipment": "Barbell",
+    "level": "Intermediate",
+    "cues": [
+      "Hinge until your torso is close to 45\u00b0",
+      "Pull the bar to your lower ribs",
+      "Keep your back flat and neck long"
+    ]
+  },
+  {
+    "id": "plank",
+    "name": "Plank",
+    "muscle": "Core",
+    "equipment": "Bodyweight",
+    "level": "Beginner",
+    "cues": [
+      "Elbows under shoulders",
+      "Squeeze glutes so your hips don't sag",
+      "Breathe steadily, don't hold your breath"
+    ]
+  },
+  {
+    "id": "romanian-deadlift",
+    "name": "Romanian deadlift",
+    "muscle": "Hamstrings",
+    "equipment": "Barbell",
+    "level": "Intermediate",
+    "cues": [
+      "Soft knees, push your hips back",
+      "Bar stays close to your legs",
+      "Stop when you feel a stretch in the hamstrings"
+    ]
+  },
+  {
+    "id": "overhead-press",
+    "name": "Overhead press",
+    "muscle": "Shoulders",
+    "equipment": "Barbell",
+    "level": "Intermediate",
+    "cues": [
+      "Brace your core and squeeze your glutes",
+      "Press straight up, move your head out of the way",
+      "Finish with the bar over your mid-foot"
+    ]
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Lat pulldown",
+    "muscle": "Back",
+    "equipment": "Cable machine",
+    "level": "Beginner",
+    "cues": [
+      "Grip slightly wider than shoulders",
+      "Pull the bar to your upper chest",
+      "Control it on the way up"
+    ]
+  },
+  {
+    "id": "walking-lunge",
+    "name": "Walking lunge",
+    "muscle": "Legs",
+    "equipment": "Dumbbells",
+    "level": "Beginner",
+    "cues": [
+      "Take a long, steady step",
+      "Back knee lowers toward the floor",
+      "Push through the front heel to step forward"
+    ]
+  },
+  {
+    "id": "goblet-squat",
+    "name": "Goblet squat",
+    "muscle": "Legs",
+    "equipment": "Dumbbell or kettlebell",
+    "level": "Beginner",
+    "cues": [
+      "Hold the weight at your chest",
+      "Elbows track inside your knees",
+      "Stay tall through the whole rep"
+    ]
+  },
+  {
+    "id": "incline-dumbbell-press",
+    "name": "Incline dumbbell press",
+    "muscle": "Chest",
+    "equipment": "Dumbbells",
+    "level": "Beginner",
+    "cues": [
+      "Bench at about 30\u00b0",
+      "Lower the dumbbells beside your chest",
+      "Press up and slightly together"
+    ]
+  },
+  {
+    "id": "seated-cable-row",
+    "name": "Seated cable row",
+    "muscle": "Back",
+    "equipment": "Cable machine",
+    "level": "Beginner",
+    "cues": [
+      "Sit tall with a slight knee bend",
+      "Pull the handle to your stomach",
+      "Let your shoulders reach forward on the return"
+    ]
+  },
+  {
+    "id": "dumbbell-curl",
+    "name": "Dumbbell curl",
+    "muscle": "Arms",
+    "equipment": "Dumbbells",
+    "level": "Beginner",
+    "cues": [
+      "Elbows stay by your sides",
+      "Turn your palms up as you lift",
+      "Lower slowly, don't swing"
+    ]
+  },
+  {
+    "id": "pull-up",
+    "name": "Pull-up",
+    "muscle": "Back",
+    "equipment": "Pull-up bar",
+    "level": "Intermediate",
+    "cues": [
+      "Start from a full hang",
+      "Pull your chest toward the bar",
+      "Use a band or assisted machine if needed"
+    ]
+  },
+  {
+    "id": "triceps-pushdown",
+    "name": "Triceps pushdown",
+    "muscle": "Arms",
+    "equipment": "Cable machine",
+    "level": "Beginner",
+    "cues": [
+      "Elbows pinned to your sides",
+      "Push down until your arms are straight",
+      "Only your forearms move"
+    ]
+  },
+  {
+    "id": "leg-press",
+    "name": "Leg press",
+    "muscle": "Legs",
+    "equipment": "Machine",
+    "level": "Beginner",
+    "cues": [
+      "Feet shoulder-width on the platform",
+      "Lower until knees reach about 90\u00b0",
+      "Don't lock your knees at the top"
+    ]
+  },
+  {
+    "id": "standing-calf-raise",
+    "name": "Standing calf raise",
+    "muscle": "Calves",
+    "equipment": "Machine or step",
+    "level": "Beginner",
+    "cues": [
+      "Rise as high as you can on your toes",
+      "Pause at the top",
+      "Lower your heels for a full stretch"
+    ]
+  },
+  {
+    "id": "hanging-knee-raise",
+    "name": "Hanging knee raise",
+    "muscle": "Core",
+    "equipment": "Pull-up bar",
+    "level": "Intermediate",
+    "cues": [
+      "Hang with straight arms",
+      "Curl your knees toward your chest",
+      "Avoid swinging between reps"
+    ]
+  },
+  {
+    "id": "lateral-raise",
+    "name": "Lateral raise",
+    "muscle": "Shoulders",
+    "equipment": "Dumbbells",
+    "level": "Beginner",
+    "cues": [
+      "Slight bend in the elbows",
+      "Raise to shoulder height",
+      "Use a light weight and go slowly"
+    ]
+  },
+  {
+    "id": "deadlift",
+    "name": "Deadlift",
+    "muscle": "Back",
+    "equipment": "Barbell",
+    "level": "Intermediate",
+    "cues": [
+      "Bar over your mid-foot",
+      "Brace, then push the floor away",
+      "Stand tall, don't lean back at the top"
+    ]
+  },
+  {
+    "id": "leg-curl",
+    "name": "Leg curl",
+    "muscle": "Hamstrings",
+    "equipment": "Machine",
+    "level": "Beginner",
+    "cues": [
+      "Pad sits just above your heels",
+      "Curl smoothly without lifting your hips",
+      "Lower under control"
+    ]
+  },
+  {
+    "id": "rowing-machine-intervals",
+    "name": "Rowing machine intervals",
+    "muscle": "Cardio",
+    "equipment": "Rowing machine",
+    "level": "Beginner",
+    "cues": [
+      "Legs, then body, then arms",
+      "Reverse the order on the way back",
+      "Work hard for one minute, then easy"
+    ]
+  },
+  {
+    "id": "kettlebell-swing",
+    "name": "Kettlebell swing",
+    "muscle": "Hips",
+    "equipment": "Kettlebell",
+    "level": "Intermediate",
+    "cues": [
+      "It's a hinge, not a squat",
+      "Snap your hips forward to swing the bell",
+      "Arms just guide the bell to chest height"
+    ]
+  },
+  {
+    "id": "mountain-climbers",
+    "name": "Mountain climbers",
+    "muscle": "Core",
+    "equipment": "Bodyweight",
+    "level": "Beginner",
+    "cues": [
+      "Start in a high plank",
+      "Drive your knees toward your chest in turn",
+      "Keep your hips level"
+    ]
+  },
+  {
+    "id": "incline-treadmill-walk",
+    "name": "Incline treadmill walk",
+    "muscle": "Cardio",
+    "equipment": "Treadmill",
+    "level": "Beginner",
+    "cues": [
+      "Set the incline between 8 and 12%",
+      "Walk without holding the rails",
+      "Keep a pace where you can still talk"
+    ]
+  },
+  {
+    "id": "cycling-or-brisk-walk",
+    "name": "Cycling or brisk walk",
+    "muscle": "Cardio",
+    "equipment": "Bike or outdoors",
+    "level": "Beginner",
+    "cues": [
+      "Keep an easy, steady pace",
+      "You should be able to hold a conversation",
+      "Aim for 30 to 40 minutes"
+    ]
+  },
+  {
+    "id": "mobility-routine",
+    "name": "Mobility routine",
+    "muscle": "Mobility",
+    "equipment": "Bodyweight",
+    "level": "Beginner",
+    "cues": [
+      "Hip openers and hamstring stretches",
+      "Thoracic rotations for the upper back",
+      "Move slowly and breathe deeply"
+    ]
+  }
+]

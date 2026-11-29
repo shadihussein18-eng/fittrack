@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-plate-blue: #2456a6;
+  --color-plate-green: #2a8253;
+}
+
+@layer base {
+  html { @apply bg-concrete text-rubber; }
+  body { margin: 0; @apply font-sans; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  h1, h2, h3 { @apply font-display; line-height: 0.95; letter-spacing: -0.005em; }
+  :focus-visible { outline: 3px solid var(--color-plate-blue); outline-offset: 2px; }
+  input, select, textarea { font: inherit; }
+}
+
+/* Reusable classes used across the pages */
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 font-semibold transition-[color,background-color,border-color,transform] duration-150 ease-out active:scale-[0.98]; }
+  .btn-primary { @apply btn bg-plate-blue text-white hover:bg-[#1c4687]; }
+  .btn-ghost { @apply btn border-2 border-rubber text-rubber hover:bg-rubber hover:text-chalk; }
+  .field { @apply w-full rounded-md border-2 border-edge bg-white px-3 py-2.5 text-rubber placeholder:text-steel/70 focus:border-plate-blue focus:outline-none; }
+  .label { @apply mb-1.5 block text-sm font-semibold; }
+}
+
+@layer utilities {
+  .press { transition: transform 100ms cubic-bezier(0.16, 1, 0.3, 1); }
+  .press:active { transform: scale(0.98); }
+  .num { font-variant-numeric: tabular-nums; }
+}

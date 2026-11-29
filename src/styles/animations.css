@@ -1,0 +1,92 @@
+/* FitTrack motion system
+   Durations come from four tokens only (100 / 150 / 200 / 300 ms).
+   Enter = ease-out, exit = ease-in. Only transform and opacity animate.
+   Documented optical exceptions (600 ms): the hero plates loading onto the bar
+   and the progress chart line drawing in. Both run once, never loop. */
+
+:root {
+  --motion-100: 100ms;
+  --motion-150: 150ms;
+  --motion-200: 200ms;
+  --motion-300: 300ms;
+  --motion-hero: 600ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --stagger: 70ms;
+}
+
+/* Page change: every route fades in and rises 8px */
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.page-enter { animation: page-in var(--motion-300) var(--ease-out) both; }
+
+/* Hero headline: each line rises out of a mask, one after another */
+@keyframes line-up {
+  from { transform: translateY(105%); }
+  to { transform: none; }
+}
+.line-mask { display: block; overflow: hidden; padding-bottom: 0.04em; }
+.line-mask > span {
+  display: block;
+  animation: line-up var(--motion-300) var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * var(--stagger) + 80ms);
+}
+
+/* Hero plates slide onto the bar from the outside */
+@keyframes load-plate {
+  from { transform: translateX(var(--from, 120px)); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.plate-in { animation: load-plate var(--motion-hero) var(--ease-out) both; }
+
+/* Plates you unload in the hero fade and shrink slightly in place.
+   They stay where they are so they never slide under a neighbouring plate. */
+.plate { transition: transform var(--motion-200) var(--ease-out), opacity var(--motion-200) var(--ease-out); }
+.plate[aria-pressed='false'] { opacity: 0.18; transform: scaleY(0.94); }
+
+/* Scroll reveal: elements fade and rise 8px when they enter the viewport */
+.reveal { opacity: 0; transform: translateY(8px); }
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  transition: opacity var(--motion-300) var(--ease-out), transform var(--motion-300) var(--ease-out);
+  transition-delay: calc(var(--i, 0) * var(--stagger));
+}
+
+/* Small surfaces: mobile menu, toasts, tab panels */
+@keyframes drop-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+.drop-in { animation: drop-in var(--motion-200) var(--ease-out) both; }
+
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.fade-in { animation: fade-in var(--motion-150) var(--ease-out) both; }
+
+/* A newly saved row flashes once so you can see where it went */
+@keyframes row-flash { from { opacity: 1; } to { opacity: 0; } }
+.row-new { position: relative; }
+.row-new::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: color-mix(in srgb, var(--color-plate-green) 18%, transparent);
+  animation: row-flash 1.2s var(--ease-in) both;
+}
+
+/* Progress chart line draws from left to right */
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.draw-line { stroke-dasharray: 1; animation: draw var(--motion-hero) var(--ease-out) both; }
+
+/* Record bars grow from the left (transform only) */
+@keyframes grow-x { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.grow-x { transform-origin: left; animation: grow-x var(--motion-300) var(--ease-out) both; animation-delay: calc(var(--i, 0) * var(--stagger)); }
+
+/* Rest timer ring counts down smoothly, one second per tick */
+.timer-ring { transition: stroke-dashoffset 1s linear; }
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter, .line-mask > span, .plate-in, .drop-in, .fade-in, .draw-line, .grow-x, .row-new::before { animation: none !important; }
+  .reveal { opacity: 1; transform: none; }
+  .plate, .press, .btn, .timer-ring { transition: none !important; }
+}

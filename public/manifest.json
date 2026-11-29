@@ -1,0 +1,9 @@
+{
+  "short_name": "FitTrack",
+  "name": "FitTrack – Workout planning and progress tracking",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1e2422",
+  "background_color": "#e3e5e1"
+}
